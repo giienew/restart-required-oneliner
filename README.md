@@ -1,7 +1,12 @@
 # Restart Required — The Honest One-Line Popup
 
-Entry for the make.fun bounty "Restart Required to Update: The Honest
-One-Line Popup" (`u-bryanphan-restart-required-to-update-the-honest-one-38780de7`).
+[![make.fun bounty](https://make.fun/badge/u-bryanphan-restart-required-to-update-the-honest-one-38780de7.svg)](https://make.fun/bounty/u-bryanphan-restart-required-to-update-the-honest-one-38780de7)
+[![rank](https://make.fun/badge/u-bryanphan-restart-required-to-update-the-honest-one-38780de7/giienew/restart-required-oneliner/rank.svg)](https://make.fun/bounty/u-bryanphan-restart-required-to-update-the-honest-one-38780de7)
+[![reward](https://make.fun/badge/u-bryanphan-restart-required-to-update-the-honest-one-38780de7/giienew/restart-required-oneliner/reward.svg)](https://make.fun/bounty/u-bryanphan-restart-required-to-update-the-honest-one-38780de7)
+
+Entry for the make.fun bounty [Restart Required to Update: The Honest
+One-Line Popup](https://make.fun/bounty/u-bryanphan-restart-required-to-update-the-honest-one-38780de7)
+(`u-bryanphan-restart-required-to-update-the-honest-one-38780de7`).
 
 `main.py` (Python 3, stdlib only) writes the one-liner to
 `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output/entry.txt`) and
